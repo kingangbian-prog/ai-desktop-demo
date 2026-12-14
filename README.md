@@ -1,4 +1,4 @@
-# AI 桌面 · 交互 Demo
+# demo14
 
 此目录用于静态网站发布。入口 HTML 使用 PBKDF2-SHA256（310000 次迭代）和 AES-256-GCM 加密；访问者在 HTTPS 页面输入口令，由浏览器 Web Crypto 解密并运行 Demo。每次刷新重新验证，不保存访问口令。
 
